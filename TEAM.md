@@ -2,6 +2,6 @@
 
 ## Onboarding
 
-- **Frontend Engineer** — UI work
-- **Backend Engineer** — API structure
-- **QA Engineer** — testing
+- **Frontend Engineer** — Santosh — UI work
+- **Backend Engineer** — Sudharsan — API structure
+- **QA Engineer** — Aashish — testing
