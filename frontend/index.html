@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TaskFlow</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: system-ui, -apple-system, sans-serif; }
+    body { background: #f4f5f7; color: #172b4d; padding: 2rem; }
+    h1 { margin-bottom: 1.5rem; font-size: 1.5rem; font-weight: 700; }
+    .board { display: flex; gap: 1.5rem; }
+    .col { flex: 1; background: #ebecf0; padding: 1rem; border-radius: 8px; min-width: 200px; }
+    .col h2 { font-size: 0.875rem; text-transform: uppercase; color: #5e6c84; margin-bottom: 1rem; letter-spacing: 0.05em; }
+    .card { background: #fff; padding: 1rem; border-radius: 6px; box-shadow: 0 1px 3px rgba(0,0,0,0.1); margin-bottom: 0.75rem; }
+    .card h3 { font-size: 0.95rem; margin-bottom: 0.5rem; }
+    .card p { font-size: 0.85rem; color: #5e6c84; margin-bottom: 0.75rem; }
+    .tag { display: inline-block; padding: 0.2rem 0.5rem; font-size: 0.75rem; font-weight: 600; border-radius: 4px; text-transform: uppercase; }
+    .todo { background: #dfe1e6; color: #42526e; }
+    .in-progress { background: #deebff; color: #0747a6; }
+    .done { background: #e3fcef; color: #006644; }
+  </style>
+</head>
+<body>
+  <h1>TaskFlow Board</h1>
+  <div class="board">
+    <div class="col">
+      <h2>To Do</h2>
+      <div class="card"><h3>Design System Setup</h3><p>Establish core color palette & typography.</p><span class="tag todo">To Do</span></div>
+      <div class="card"><h3>Auth Flow</h3><p>Implement JWT authentication handlers.</p><span class="tag todo">To Do</span></div>
+    </div>
+    <div class="col">
+      <h2>In Progress</h2>
+      <div class="card"><h3>API Scaffold</h3><p>Build basic express routing layer.</p><span class="tag in-progress">In Progress</span></div>
+    </div>
+    <div class="col">
+      <h2>Done</h2>
+      <div class="card"><h3>Repository Init</h3><p>Initialize project structure & git repo.</p><span class="tag done">Done</span></div>
+    </div>
+  </div>
+</body>
+</html>
